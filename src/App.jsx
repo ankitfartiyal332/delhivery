@@ -425,7 +425,7 @@ function App() {
         </div>
 
         <div className="p-7 bg-gray-700 text-gray-800 my-20">
-          <div className="mb-8 ">
+          <div className="mb-8">
             <p className="text-3xl font-bold text-white">DELHI<span class="text-red-600">VERY</span></p>
             <p className='text-white'>ISO 9001:2015, ISO 27001:2013 Certified Company</p>
             <p className='text-white'>CIN: L63090DL2011PLC221234</p>
@@ -448,7 +448,7 @@ function App() {
                 <p>D2C Brands</p>
                 <p>Personal Courier</p>
                 <p>B2B Enterprises</p>
-              </div>
+              </div>  
             </div>
 
             <div className="flex flex-wrap sm:flex-row w-full lg:w-1/3 gap-8">
@@ -464,7 +464,7 @@ function App() {
                 <p>Governance</p>
                 <p>Investor Relations</p>
                 <p>ODR Portal</p>
-                <p>Press Release</p>
+                 <p>Press Release</p>
                 <p>Careers</p>
               </div>
             </div>
